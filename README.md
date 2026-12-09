@@ -1,6 +1,6 @@
 # VillaGym
 
-Sistema de gestión del gimnasio VillaGym. Proyecto final de **Base de Datos III** (Univalle).
+Sistema de gestión del gimnasio VillaGym. Proyecto final de **Programación Móvil III** (Univalle).
 
 **Equipo:** Bohorquez Suarez Santiago · Bustos Franco David · Condori Quiñonez Sebastián · Mollo Chambi Kevin
 

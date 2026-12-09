@@ -1,7 +1,7 @@
 /* =====================================================================
    villagym_db  -  VillaGym: sistema de gestión de gimnasio (versión Flutter)
    Motor: SQL Server 2019 o superior (Express / Developer)
-   Materia: Base de Datos III  -  Bohorquez Suarez Santiago · Bustos Franco David · Condori Quiñonez Sebastián · Mollo Chambi Kevin
+   Materia: Programación Móvil III  -  Bohorquez Suarez Santiago · Bustos Franco David · Condori Quiñonez Sebastián · Mollo Chambi Kevin
 
    Crea la base, las 13 tablas, sus restricciones y datos ficticios.
    Ejecutar completo en SSMS (F5). ¡Borra la base si ya existe!

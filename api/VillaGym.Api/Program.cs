@@ -134,7 +134,7 @@ builder.Services.AddSwaggerGen(o =>
     {
         Title = "VillaGym API",
         Version = "v1",
-        Description = "API del sistema de gestión de gimnasio VillaGym (Base de Datos III · Univalle).",
+        Description = "API del sistema de gestión de gimnasio VillaGym (Programación Móvil III · Univalle).",
     });
     o.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {

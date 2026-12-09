@@ -549,7 +549,7 @@ class _PantallaLandingState extends ConsumerState<PantallaLanding> {
         child: _limite(Column(children: [
           const Marca(tamano: 22),
           const SizedBox(height: 10),
-          Text('Proyecto académico de Base de Datos III · Univalle. Gimnasio y datos ficticios.',
+          Text('Proyecto académico de Programación Móvil III · Univalle. Gimnasio y datos ficticios.',
               textAlign: TextAlign.center, style: VG.cuerpo(color: Colors.white60, size: 13)),
           const SizedBox(height: 4),
           Text('Fotos: Victor Freitas, Sven Mieke, Vitaly Gariev, Geert Pieters, bruce mars y Tyler Raye en Unsplash.',
